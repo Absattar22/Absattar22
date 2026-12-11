@@ -17,8 +17,8 @@
   - **[LinkedIn](https://www.linkedin.com/in/zeyad-abdelsattar-4942462bb/)**
 
 - 📄 Know about my experiences :
-  - **[My Cv](https://drive.google.com/file/d/1Y7hmH7Ud6-YHbykOwP3CWLe1oau6U-nP/view?usp=sharing)**
-  - **[My Portfolio](https://zeyadabdelsattarportfolio.lovable.app/)** 
+  - **[My Cv](https://drive.google.com/file/d/1H0CGjsm2zkoU0mtqlUfqn21ixyYvyc--/view?usp=sharing)**
+  - **[My Portfolio](https://absattar22.github.io/)** 
 
 ###
 
